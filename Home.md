@@ -7,3 +7,6 @@ Welcome to the Nerdherd wiki!
 * Tas S - tazmahi
 * Utkarsh S - utkarsh-saraswat
 * Zhipeng Z - zhipeng4
+
+## Project Part 2 Deliverables
+* [Product Backlog](https://github.com/CMPUT301W21T14/nerdherd/projects/1)
