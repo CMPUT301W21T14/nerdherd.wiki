@@ -1,12 +1,12 @@
 Welcome to the Nerdherd wiki!
 
 ## Teams Members
-* Andrew D - Dearborn98
-* Harjot D - gochibhai
-* Ogooluwa S - ogosamuel
-* Tas S - tazmahi
-* Utkarsh S - utkarsh-saraswat
-* Zhipeng Z - zhipeng4
+* Andrew D: Dearborn98
+* Harjot D: gochibhai
+* Ogooluwa S: ogosamuel
+* Tasbire S: tazmahi
+* Utkarsh S: utkarsh-saraswat
+* Zhipeng Z: zhipeng4
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W21T14/nerdherd/projects/1)
