@@ -14,6 +14,7 @@ Welcome to the Nerdherd wiki!
 * [UML](https://github.com/CMPUT301W21T14/nerdherd/wiki/UML)
 
 ## Project Part 3 Deliverables
+* [Project Code]
 * [Product Backlog](https://github.com/CMPUT301W21T14/nerdherd/projects/1)
 * [Storyboard Sequences](https://github.com/CMPUT301W21T14/nerdherd/wiki/Project-Part-3:-Storyboard)
 * [UML](https://github.com/CMPUT301W21T14/nerdherd/wiki/Project-Part-3:-UML)
