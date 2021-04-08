@@ -3,8 +3,8 @@ Welcome to the Nerdherd wiki!
 ## Teams Members
 * Andrew D: Dearborn98
 * Harjot D: gochibhai
+* Keaton R: kroule
 * Ogooluwa S: ogosamuel
-* Tasbire S: tazmahi
 * Utkarsh S: utkarsh-saraswat
 * Zhipeng Z: zhipeng4
 
